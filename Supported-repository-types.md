@@ -1,3 +1,65 @@
-There is built in support for *GitHub*, *JIRA* and *Bugzilla* task repositories, however other repository types should also work. Tasks from *GitHub* are grouped by the name of the first query they appear in. Tasks from *Bugzilla* repositories are grouped by the *product*. When for instance using a *JIRA* repository you may want to group by a different field, this can be done by right clicking on a task and selecting a field from the **Set Grouping Field...** menu.
+# Optional Mylyn and repository connectors
 
-Note that the timekeeping data are stored in the task repository so they follow your workspace. If the workspace is lost, so is the timekeeping data.
+Timekeeper 2.0's native projects, tasks and activity editor work without Mylyn.
+Install **Timekeeper Mylyn integration** to track Mylyn activation and
+synchronize local tasks/categories. Install repository connectors separately.
+Keep the Eclipse 2026-09 dependency site enabled; the adapter requires Mylyn
+Tasks 4.12. See [installation](Installing-Timekeeper-2.0).
+
+Recorded time is stored in Timekeeper's configured H2 database, not in Jira or
+another task repository. Removing a provider issue from Task List does not
+remove its recorded activities. Those records remain available for Workweek
+editing, labels and reports.
+
+## Jira compatibility candidate
+
+Jira support for 2.0 is tracked in
+[#230](https://github.com/turesheim/eclipse-timekeeper/issues/230). The grouping
+and issue-key changes described here are in
+[PR #232](https://github.com/turesheim/eclipse-timekeeper/pull/232); use a build
+containing that change when testing. A main build does not include an unmerged
+pull request.
+
+The tested connector installation is **JiraConnector 6.0.0.202605160149** with
+Eclipse 4.41, Java 21 and Mylyn 4.12. Its update site is:
+
+```text
+https://gnl42.github.io/JiraConnector-update/
+```
+
+Install **Timekeeper Mylyn integration**, add the connector site through
+**Help > Install New Software...**, select **Mylyn Tasks Connector: Jira**,
+and restart. Add a Jira repository through **Task Repositories** and use the
+connector's own credential settings. Timekeeper does not manage Jira credentials
+or send its activities to Jira worklogs.
+
+The candidate adds a **Timekeeper** section to Jira repository settings:
+
+| Group new issues by | Behavior |
+| --- | --- |
+| Jira project | Use the Jira project's display name. This is the default. |
+| Mylyn category | Use the task's Mylyn category, or **Uncategorized** when none is present. |
+| Custom field | Enter a REST field ID such as `customfield_10001`, or its full Mylyn ID `attribute.jira.custom::customfield_10001`. Option display labels are used when available. |
+
+A missing, empty or unavailable project/custom-field value produces **None**. Changing
+this setting affects new imports and preserves existing Timekeeper project
+assignments. Workweek displays issue keys such as `TK-42`; the numeric Jira
+issue ID is kept separately so a key change can retain the native UUID and
+recorded history. Offline key display can use the stored Jira browse URL.
+
+Actual connector installation, restart, repository-settings UI and automated
+metadata/tracking fixtures have passed. **Live Jira Cloud and Data Center
+querying and authentication have not been verified.** A known upstream Mylyn
+Task List theme-parser Error Log entry remains open. Installation and fixtures
+do not establish live Jira compatibility; #230 remains open for that acceptance.
+
+## Other Mylyn tasks
+
+Local Mylyn tasks/categories require no repository connector. The adapter also
+groups GitHub tasks by their Mylyn category (or **Uncategorized**) and supports
+Bugzilla product grouping. This is an integration path, not installed-connector certification
+for those providers on the 2.0 baseline. Other connector types may supply
+external identities, but are not verified by the Jira tests.
+
+The [earlier Wiki instructions](Earlier-release-guide) are archived separately.
+Their old storage claims and grouping-menu instructions do not apply to 2.0.
