@@ -61,6 +61,11 @@ activities can be deleted. The editor validates the interval and reports a
 conflict if the record changed while you were editing. This editing remains
 available when a linked Mylyn issue is offline or no longer in Task List.
 
+For inline editing, click once to select an activity. Click the selected activity's
+summary or time cell again, or press **Enter** in the focused cell, to edit it.
+Both regular and keypad Enter are supported. Press **Enter** to save or **Escape**
+to cancel. Clicking another activity selects it before editing.
+
 ## Labels and weekly reports
 
 Configure labels in **Preferences > Timekeeper > Labels** and assign them to

@@ -15,10 +15,9 @@ editing, labels and reports.
 
 Jira support for 2.0 is tracked in
 [#230](https://github.com/turesheim/eclipse-timekeeper/issues/230). The grouping
-and issue-key changes described here are in
-[PR #232](https://github.com/turesheim/eclipse-timekeeper/pull/232); use a build
-containing that change when testing. A main build does not include an unmerged
-pull request.
+and issue-key changes described here are merged into main through
+[PR #236](https://github.com/turesheim/eclipse-timekeeper/pull/236), together
+with automatic acceptance tests using the actual released connector.
 
 The tested connector installation is **JiraConnector 6.0.0.202605160149** with
 Eclipse 4.41, Java 21 and Mylyn 4.12. Its update site is:
@@ -47,8 +46,12 @@ assignments. Workweek displays issue keys such as `TK-42`; the numeric Jira
 issue ID is kept separately so a key change can retain the native UUID and
 recorded history. Offline key display can use the stored Jira browse URL.
 
-Actual connector installation, restart, repository-settings UI and automated
-metadata/tracking fixtures have passed. **Live Jira Cloud and Data Center
+Actual connector installation, restart and repository-settings UI have passed.
+The released connector's REST client, query/metadata mapping, task editor,
+activation, offline editing and second-process history preservation are tested
+automatically with synthetic REST responses. See the
+[automated acceptance report](https://github.com/turesheim/eclipse-timekeeper/blob/main/baseline/JIRA-AUTOMATED-ACCEPTANCE.md).
+**Live Jira Cloud and Data Center
 querying and authentication have not been verified.** A known upstream Mylyn
 Task List theme-parser Error Log entry remains open. Installation and fixtures
 do not establish live Jira compatibility; #230 remains open for that acceptance.

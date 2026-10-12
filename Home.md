@@ -6,13 +6,14 @@ connectors are optional.
 
 ## Timekeeper 2.0 guide
 
-This guide prepares the **2.0 release candidate**. As of October 11, 2026,
+This guide describes the **2.0 development candidate**. As of October 12, 2026,
 2.0 is not published; the stable update channel has no 2.0 repository yet.
 Check [GitHub Releases](https://github.com/turesheim/eclipse-timekeeper/releases)
 for available versions. Jira compatibility work is tracked in
 [#230](https://github.com/turesheim/eclipse-timekeeper/issues/230) and
-[PR #232](https://github.com/turesheim/eclipse-timekeeper/pull/232); live Jira
-acceptance is still pending.
+[merged PR #236](https://github.com/turesheim/eclipse-timekeeper/pull/236).
+Automatic JiraConnector 6 tests run in CI; live Jira acceptance and other open
+release tasks are still pending. No 2.0 release candidate has been published.
 
 - [Installation and upgrade](Installing-Timekeeper-2.0)
 - [Projects, tasks, activities, labels and reports](Timekeeper-2.0-User-Guide)

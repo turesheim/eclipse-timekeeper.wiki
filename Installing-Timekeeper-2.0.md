@@ -3,7 +3,8 @@
 Timekeeper 2.0 targets **Eclipse 2026-09 (4.41) and Java 21**. Mylyn is optional;
 the integration feature requires Mylyn Tasks 4.12.
 
-**Publication status, October 11, 2026:** 2.0 is still a candidate. The URLs
+**Publication status, October 12, 2026:** 2.0 is still in development; no release
+candidate has been published. The URLs
 below become installable when a release with p2 assets is published. Before
 that, use a candidate build from GitHub Actions.
 
