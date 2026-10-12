@@ -12,6 +12,16 @@ Timekeeper > Workweek**. Workweek shows projects, tasks, their activities and
 time totals for the selected week. The navigation buttons move one week back
 or forward; week numbering follows the current locale.
 
+Use **Expand all** and **Collapse all** in the toolbar or view menu to open or
+close the project and task hierarchy. Database updates and refresh retain the
+expansion state you chose.
+
+**Show all tasks** is enabled by default, including tasks with no time in the
+displayed week. Turn it off to show tasks with activities that week and the
+parents needed to reach them. The choice is retained when you reopen Workweek
+and applies as you navigate weeks. It changes which tasks are displayed;
+recorded activities, time totals and exported reports are unaffected.
+
 ![Workweek](https://raw.githubusercontent.com/turesheim/eclipse-timekeeper/main/resources/screenshots/standalone-workweek.png)
 
 ## Create projects and tasks
