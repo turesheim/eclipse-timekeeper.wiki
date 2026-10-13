@@ -22,7 +22,7 @@ parents needed to reach them. The choice is retained when you reopen Workweek
 and applies as you navigate weeks. It changes which tasks are displayed;
 recorded activities, time totals and exported reports are unaffected.
 
-![Workweek](https://raw.githubusercontent.com/turesheim/eclipse-timekeeper/main/resources/screenshots/standalone-workweek.png)
+![Workweek](https://raw.githubusercontent.com/turesheim/eclipse-timekeeper/main/docs/assets/screenshots/standalone-workweek.png)
 
 ## Create projects and tasks
 
@@ -32,7 +32,7 @@ recorded activities, time totals and exported reports are unaffected.
 3. Right-click a task and choose **New subtask...** to extend its hierarchy.
    A root task can instead use **No project**.
 
-![Creating a task](https://raw.githubusercontent.com/turesheim/eclipse-timekeeper/main/resources/screenshots/standalone-task-dialog.png)
+![Creating a task](https://raw.githubusercontent.com/turesheim/eclipse-timekeeper/main/docs/assets/screenshots/standalone-task-dialog.png)
 
 Projects and tasks appear before they have recorded time. Right-click to edit
 or delete them. Editing a task lets you rename it, change its URL, move it to
@@ -87,7 +87,7 @@ configured report templates. Browse to the desired week first. Copy places
 the report on the clipboard; Save writes it to a file. Customize or add
 FreeMarker templates in **Preferences > Timekeeper > Report Templates**.
 
-![Report templates](https://raw.githubusercontent.com/turesheim/eclipse-timekeeper/main/resources/screenshots/preferences-templates.png)
+![Report templates](https://raw.githubusercontent.com/turesheim/eclipse-timekeeper/main/docs/assets/screenshots/preferences-templates.png)
 
 Report export presents recorded time. Database CSV import/export is a separate
 convenience interchange for current-schema records and relationships; neither
@@ -101,7 +101,7 @@ local tasks. Categories correspond to native projects, local tasks to root
 tasks, and nested local tasks to subtasks. Mylyn editing and activation work
 through the same Timekeeper records.
 
-![Native Task List hierarchy](https://raw.githubusercontent.com/turesheim/eclipse-timekeeper/main/resources/screenshots/native-task-tree.png)
+![Native Task List hierarchy](https://raw.githubusercontent.com/turesheim/eclipse-timekeeper/main/docs/assets/screenshots/native-task-tree.png)
 
 Creating a native record in Workweek does not automatically create a Mylyn
 category or task unless **Show new Timekeeper projects and tasks in Mylyn Task

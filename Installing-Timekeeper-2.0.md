@@ -58,7 +58,7 @@ shared storage under `.timekeeper` in your home directory. Workspace-relative
 storage and an explicit H2 JDBC URL are also supported. Restart after changing
 the database location.
 
-![Database preferences](https://raw.githubusercontent.com/turesheim/eclipse-timekeeper/main/resources/screenshots/preferences-database.png)
+![Database preferences](https://raw.githubusercontent.com/turesheim/eclipse-timekeeper/main/docs/assets/screenshots/preferences-database.png)
 
 2.0 uses **H2 2.5.250, schema version 2**. It initializes empty storage; it does
 not import old H2 files, unversioned databases or Mylyn attribute storage.
@@ -70,7 +70,7 @@ For a current-schema backup, stop all clients and copy the closed `.mv.db`
 file. Keep its location, JDBC URL and matching Timekeeper/H2 versions with the
 backup. Never copy an open file. Test a backup in a separate location using the
 same versions; do not overwrite the original. See the
-[versioned backup and restore procedure](https://github.com/turesheim/eclipse-timekeeper/blob/main/DATABASE-RECOVERY.md).
+[versioned backup and restore procedure](https://github.com/turesheim/eclipse-timekeeper/blob/main/docs/operations/DATABASE-RECOVERY.md).
 CSV interchange and report exports are not database backups.
 
 To return to an earlier Timekeeper release, stop Eclipse, uninstall 2.0,

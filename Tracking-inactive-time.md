@@ -26,7 +26,7 @@ one on return. The correction is handled when activity resumes.
 
 Idle detection has native checks on macOS, Windows and Linux/X11. A pure Wayland
 session is unsupported; XWayland needs a usable `DISPLAY` and XScreenSaver.
-See [platform acceptance](https://github.com/turesheim/eclipse-timekeeper/blob/main/baseline/PLATFORM-ACCEPTANCE.md)
+See [platform acceptance](https://github.com/turesheim/eclipse-timekeeper/blob/main/docs/verification/PLATFORM-ACCEPTANCE.md)
 for tested architectures and runtime limits. Where idle detection is unavailable,
 start/stop and correct intervals manually in Workweek.
 

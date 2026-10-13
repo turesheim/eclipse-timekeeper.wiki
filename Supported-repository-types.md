@@ -50,7 +50,7 @@ Actual connector installation, restart and repository-settings UI have passed.
 The released connector's REST client, query/metadata mapping, task editor,
 activation, offline editing and second-process history preservation are tested
 automatically with synthetic REST responses. See the
-[automated acceptance report](https://github.com/turesheim/eclipse-timekeeper/blob/main/baseline/JIRA-AUTOMATED-ACCEPTANCE.md).
+[automated acceptance report](https://github.com/turesheim/eclipse-timekeeper/blob/main/docs/verification/JIRA-AUTOMATED-ACCEPTANCE.md).
 **Live Jira Cloud and Data Center
 querying and authentication have not been verified.** A known upstream Mylyn
 Task List theme-parser Error Log entry remains open. Installation and fixtures

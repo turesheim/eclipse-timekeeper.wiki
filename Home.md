@@ -24,5 +24,5 @@ release tasks are still pending. No 2.0 release candidate has been published.
 The [repository README](https://github.com/turesheim/eclipse-timekeeper) covers
 requirements, build instructions and acceptance evidence. Versioned storage
 policies remain in the repository's
-[database guide](https://github.com/turesheim/eclipse-timekeeper/blob/main/DATABASE-RECOVERY.md)
-and [data model](https://github.com/turesheim/eclipse-timekeeper/blob/main/DATA-MODEL.md).
+[database guide](https://github.com/turesheim/eclipse-timekeeper/blob/main/docs/operations/DATABASE-RECOVERY.md)
+and [data model](https://github.com/turesheim/eclipse-timekeeper/blob/main/docs/architecture/DATA-MODEL.md).
